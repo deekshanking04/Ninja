@@ -1,0 +1,6 @@
+{
+  "name": "Ninja World",
+  "description": "Anime-inspired 3D open-world ninja action RPG with cel-shaded village exploration, real-time combat, chakra jutsu, NPC missions, and full PC/mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
